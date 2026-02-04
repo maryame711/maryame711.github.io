@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Personal website" />
+  <title>Maryam Elfakir — Portfolio</title>
+  <style>
+    :root{
+      --bg:#ffffff; --text:#0f172a; --muted:#475569; --border:#e5e7eb;
+      --chip:#f8fafc; --link:#0f172a; --max:920px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font:15px/1.55 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    a{color:var(--link); text-decoration:none; border-bottom:1px solid rgba(15,23,42,.18)}
+    a:hover{border-bottom-color:rgba(15,23,42,.55)}
+    .wrap{max-width:var(--max); margin:0 auto; padding:44px 18px 64px}
+    header{display:flex; gap:18px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+    h1{font-size:28px; margin:0 0 6px}
+    .headline{margin:0 0 12px; color:var(--muted)}
+    .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+    .chip{
+      display:inline-flex; align-items:center; gap:6px;
+      padding:6px 10px; border:1px solid var(--border); background:var(--chip);
+      border-radius:999px; color:var(--muted); font-size:13px;
+    }
+    nav{display:flex; gap:14px; flex-wrap:wrap; margin-top:8px}
+    .card{
+      border:1px solid var(--border); border-radius:16px; padding:18px 18px;
+      margin-top:18px;
+    }
+    h2{font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+    .grid{display:grid; grid-template-columns:1fr; gap:12px}
+    @media(min-width:860px){ .grid{grid-template-columns:1fr 1fr} }
+    .item{padding:12px; border:1px solid var(--border); border-radius:14px}
+    .item h3{margin:0 0 4px; font-size:15px}
+    .sub{color:var(--muted); font-size:13px; margin:0 0 8px}
+    ul{margin:0; padding-left:18px}
+    li{margin:6px 0}
+    .twoCol{display:grid; grid-template-columns:1fr; gap:12px}
+    @media(min-width:860px){ .twoCol{grid-template-columns:1.2fr .8fr} }
+    footer{margin-top:22px; color:var(--muted); font-size:13px}
+    .topline{display:flex; gap:14px; align-items:center; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 12px; border-radius:999px; border:1px solid var(--border);
+      background:#fff;
+    }
+    .btn:hover{background:#f8fafc}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="min-width:280px; flex:1">
+        <h1>Maryam Elfakir</h1>
+        <p class="headline">YOUR ONE-LINE HEADLINE (e.g., Consulting • Analytics • Strategy)</p>
+
+        <div class="topline">
+          <nav aria-label="Primary">
+            <a class="btn" href="mailto:YOUR_EMAIL">Email</a>
+            <a class="btn" href="YOUR_LINKEDIN_URL" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn" href="YOUR_GITHUB_URL" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          </nav>
+        </div>
+
+        <div class="meta">
+          <span class="chip">People Analytics</span>
+          <span class="chip">Consulting</span>
+          <span class="chip">Strategy</span>
+          <span class="chip">Leadership</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Summary</h2>
+      <div class="twoCol">
+        <div>
+          <p style="margin:0; color:var(--muted)">
+            I’m a student leader and analyst focused on turning messy information into clear decisions—across strategy,
+            venture research, operations, and people analytics. I’ve led high-impact recruitment and program initiatives,
+            built data-backed recommendations, and worked across teams to deliver results.
+          </p>
+        </div>
+        <div>
+          <div class="item">
+            <h3>Selected Impact</h3>
+            <ul>
+              <li>Increased company growth <strong>24%</strong> and revenue <strong>38%</strong> via strategy execution.</li>
+              <li>Improved investment success rates by <strong>23%</strong> through startup analysis & market mapping.</li>
+              <li>Designed HR strategies targeting <strong>27%</strong> turnover reduction using sentiment insights.</li>
+              <li>Led recruiting to <strong>140+</strong> applications and onboarded <strong>30</strong> new members.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Experience</h2>
+      <div class="grid">
+
+        <div class="item">
+          <h3>Operational Strategist / People Analytics Extern</h3>
+          <p class="sub">Analytics • Python • Sentiment Analysis</p>
+          <ul>
+            <li>Analyzed ~800+ employee reviews across 50+ Amazon Fulfillment Centers using Python + sentiment analysis.</li>
+            <li>Connected employee experience themes to productivity, performance, and turnover signals.</li>
+            <li>Delivered 3 actionable HR strategies aimed at reducing turnover by 27% (benchmark-driven).</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Venture Capital & Business Analyst Extern</h3>
+          <p class="sub">Market Research • Excel • Dashboards</p>
+          <ul>
+            <li>Researched performance metrics, trends, and models across 50+ startups; built market maps in GenAI sectors.</li>
+            <li>Used Excel for quantitative analysis to identify high-potential startups; contributed to 23% improved investment success.</li>
+            <li>Presented insights via reports/dashboards to inform leadership prioritization.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Business Strategist</h3>
+          <p class="sub">Growth Strategy • KPIs • SWOT</p>
+          <ul>
+            <li>Optimized media channels + access to products to attract customers (24% growth, 38% revenue increase).</li>
+            <li>Defined KPIs (satisfaction, growth, margin, retention, ROI) to measure and steer execution.</li>
+            <li>Conducted SWOT analysis to support decisions and refine organizational goals.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Project Manager</h3>
+          <p class="sub">Cross-functional Leadership • Delivery</p>
+          <ul>
+            <li>Supervised student-led projects, coordinating timelines, guidance, and progress to hit milestones on time.</li>
+            <li>Led cross-functional teams (architects/engineers) with bi-weekly meetings to improve cohesion + outcomes.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Juvenile Court Attorney</h3>
+          <p class="sub">Client Advocacy • Case Strategy • Courtroom Representation</p>
+          <ul>
+            <li>Managed ~3 cases/week and served 150+ juvenile clients annually from consultation through resolution.</li>
+            <li>Built trial strategies by analyzing evidence + witness testimony; achieved favorable outcomes in 85% of cases.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Teaching Assistant</h3>
+          <p class="sub">Classroom Support • Lesson Planning</p>
+          <ul>
+            <li>Supported lesson planning and classroom management to maintain a strong learning environment.</li>
+            <li>Facilitated interactive activities to increase participation and comprehension.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Leadership & Involvement</h2>
+      <div class="grid">
+
+        <div class="item">
+          <h3>Florida Technology Pathways (FTP)</h3>
+          <p class="sub">President • VP Recruitment • Mentor • Senior Analyst • Analyst</p>
+          <ul>
+            <li>President: Set org strategy; aligned recruitment, marketing, finance, and education for career readiness.</li>
+            <li>Recruitment: Led outreach/selection—140+ applications, onboarded 30; later 100+ applications, onboarded 24.</li>
+            <li>Senior Analyst: Cleaned/validated data with SQL + Excel; optimized outreach to drive 150% application increase.</li>
+            <li>Mentor: Coached mentees through case prep + interview readiness with tailored feedback.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>HYSE (Heavener Second-Year Experience)</h3>
+          <p class="sub">Captain • Participant</p>
+          <ul>
+            <li>Facilitated workshops/socials and supported 5–10 participants per retreat through mentorship and guidance.</li>
+            <li>Led sessions on professionalism, public speaking, creativity, and adaptability.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Programs & Competitive Selection</h3>
+          <p class="sub">P&G IT STANDOUT • MLT Fellow • HSF Scholar • FTI SLP • Heavener Leadership Challenge</p>
+          <ul>
+            <li>P&G STANDOUT: Selected 1 of 160 from 10,000+ applicants; workshops, panels, simulations in Cincinnati.</li>
+            <li>MLT: Fellow in a selective leadership program with workshops/networking and skill-building.</li>
+            <li>HSF Scholar: Selected from 69,000+ applicants; leadership summit and mentorship resources.</li>
+            <li>FTI SLP: Consulting workshops, case discussions, and structured solution presentations.</li>
+            <li>Heavener Leadership Challenge: Selected from 150+ applicants; leadership practices + capstone project.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Campus Organizations</h3>
+          <p class="sub">APEX Sales Team • UF BUMP • D2C Ambassador • Finance / PR / Bootcamp Leadership</p>
+          <ul>
+            <li>APEX: Trained in consultative selling, objection handling, discovery, and value-based pitching.</li>
+            <li>UF BUMP: Mentor/mentee support with weekly meetings on resumes, networking, and career development.</li>
+            <li>D2C Ambassador: Promoted opportunities and connected peers with executive-focused events and insights.</li>
+            <li>Leadership roles: Finance Committee, PR Coordinator, Corporate Cabinet Bootcamp Director (workshops + partnerships).</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Case Competition</h3>
+          <p class="sub">Warrington Undergraduate Case Competition</p>
+          <ul>
+            <li>Finalist among 15 teams and 57 competitors, sharpening structured problem-solving and presentation skills.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <div class="card" style="padding:14px 16px">
+        <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap">
+          <span>© <span id="y"></span> YOUR NAME</span>
+          <span>Built for GitHub Pages • Single-file HTML</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
